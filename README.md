@@ -8,7 +8,7 @@
 
 **Vaani** is a native macOS dictation app I built for Gujarati, Hindi, and English. Hold a shortcut to speak, see the transcript live, then release to insert it into the app you’re using. It handles Gujlish and Hinglish and supports local and optional cloud dictation.
 
-[![Vaani’s live dictation overlay inserting Hindi and Gujlish into TextEdit](https://portfolio.akashlabs.in/assets/projects/vaani.jpg)](https://portfolio.akashlabs.in/projects/vaani)
+[![Vaani’s Finished overlay with Hindi and Hinglish text in TextEdit](https://raw.githubusercontent.com/Akash-035/vaani/67a25a0000139c5797e9eb35e7fc25a49a4ee5cf/docs/vaani-finished-dictation.jpg)](https://portfolio.akashlabs.in/projects/vaani)
 
 [Project walkthrough](https://portfolio.akashlabs.in/projects/vaani) · [Source](https://github.com/Akash-035/vaani) · [Demo on X](https://x.com/Akash_Code/status/2102045598526620106)
 
